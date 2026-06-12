@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>PT210P Study Deck</title>
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="protools-shell">
+      <header class="window-titlebar">
+        <div class="window-dots" aria-hidden="true">
+          <span></span><span></span><span></span>
+        </div>
+        <div>
+          <p class="eyebrow">PT210P Estudio</p>
+          <h1>Tarjetas literales: Pro Tools</h1>
+        </div>
+        <div class="timecode" id="timecode">001|01|000</div>
+      </header>
+
+      <section class="transport" aria-label="Controles de estudio">
+        <button id="prevBtn" class="transport-btn" type="button" aria-label="Tarjeta anterior">⏮</button>
+        <button id="checkBtn" class="transport-btn record" type="button">●</button>
+        <button id="nextBtn" class="transport-btn" type="button" aria-label="Siguiente tarjeta">⏭</button>
+        <button id="shuffleBtn" class="mode active" type="button">Shuffle</button>
+        <button id="studyBtn" class="mode" type="button">Study</button>
+        <button id="resetBtn" class="mode" type="button">Reset</button>
+        <div class="scorebox">
+          <strong id="scoreText">0/0</strong>
+          <span>Score</span>
+        </div>
+      </section>
+
+      <section class="edit-area">
+        <aside class="track-column" aria-label="Temas">
+          <h2>Tracks</h2>
+          <div id="topicList" class="track-list"></div>
+        </aside>
+
+        <article class="clip-window" aria-live="polite">
+          <div class="clip-meta">
+            <span id="topicBadge">Edit</span>
+            <span id="variantBadge">Take A</span>
+          </div>
+          <h2 id="questionText"></h2>
+          <div id="answers" class="answers"></div>
+          <div id="feedback" class="feedback" hidden></div>
+        </article>
+
+        <aside class="mix-column" aria-label="Progreso">
+          <h2>Mix</h2>
+          <div class="mix-readout">
+            <span>Verified deck</span>
+            <strong id="bankCount">0 cards</strong>
+          </div>
+          <div class="meter" aria-hidden="true"><span id="meterFill"></span></div>
+          <p id="progressText"></p>
+          <button id="sourcesBtn" class="secondary" type="button">Fuentes APA</button>
+        </aside>
+      </section>
+    </main>
+
+    <dialog id="sourcesDialog">
+      <h2>Fuentes y alcance</h2>
+      <p>
+        Las tarjetas se basan solo en filas marcadas como OK en la bitácora local
+        <strong>transcripcion_quizizz_qc.csv</strong>, revisada contra el archivo
+        <strong>quizziz.mov</strong>. Las filas incompletas o dudosas no se cargan.
+      </p>
+      <ul id="sourceList"></ul>
+      <button id="closeSourcesBtn" type="button">Cerrar</button>
+    </dialog>
+
+    <script src="qc-data.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>

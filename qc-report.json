@@ -1,0 +1,57 @@
+{
+  "generated_at": "2026-06-11T15:44:40.478Z",
+  "source_csv": "transcripcion_quizizz_qc.csv",
+  "counts": {
+    "OK": 112,
+    "INCOMPLETO": 4
+  },
+  "total_rows": 116,
+  "active_cards": 111,
+  "schema_issues": [],
+  "missing_counters": {
+    "intento1_1_to_50": [],
+    "intento2_1_to_58": []
+  },
+  "excluded_ok_rows": [
+    {
+      "csv_line": 45,
+      "contador_visible": "44/50",
+      "motivo": "Tiene texto pendiente, no visible o dudoso en campos cargables."
+    }
+  ],
+  "not_ok_rows": [
+    {
+      "csv_line": 52,
+      "contador_visible": "51/58",
+      "estado_qc": "INCOMPLETO",
+      "pregunta_literal": "[no visible como pregunta; aparece bloque de video/meme]",
+      "respuesta_verde_literal": "[pendiente]",
+      "notas_qc": "Capturas 855.0-858.2 muestran bloque de video/meme; a 858.4 ya aparece 52/58. No se promueve a tarjeta activa sin pregunta visible."
+    },
+    {
+      "csv_line": 61,
+      "contador_visible": "intento2 2/58",
+      "estado_qc": "INCOMPLETO",
+      "pregunta_literal": "[no visible en video; salto entre feedback 1/58 y pregunta 5/58]",
+      "respuesta_verde_literal": "[pendiente]",
+      "notas_qc": "Capturas 1160.5-1161.6 muestran feedback verde de 1/58; a 1161.7 ya aparece 5/58. No hay frame visible para 2/58."
+    },
+    {
+      "csv_line": 62,
+      "contador_visible": "intento2 3/58",
+      "estado_qc": "INCOMPLETO",
+      "pregunta_literal": "[no visible en video; salto entre feedback 1/58 y pregunta 5/58]",
+      "respuesta_verde_literal": "[pendiente]",
+      "notas_qc": "Capturas 1160.5-1161.6 muestran feedback verde de 1/58; a 1161.7 ya aparece 5/58. No hay frame visible para 3/58."
+    },
+    {
+      "csv_line": 63,
+      "contador_visible": "intento2 4/58",
+      "estado_qc": "INCOMPLETO",
+      "pregunta_literal": "[no visible en video; salto entre feedback 1/58 y pregunta 5/58]",
+      "respuesta_verde_literal": "[pendiente]",
+      "notas_qc": "Capturas 1160.5-1161.6 muestran feedback verde de 1/58; a 1161.7 ya aparece 5/58. No hay frame visible para 4/58."
+    }
+  ],
+  "duplicate_status_conflicts": []
+}
